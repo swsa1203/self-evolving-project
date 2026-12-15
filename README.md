@@ -1,7 +1,6 @@
 # ZEST: Zero-Data Self-Play for Temporal Understanding in VideoLLMs
 
 **자기주도적 문제 생성과 강화학습을 통한 비디오 언어 모델의 운동 이해 향상**
-김수아, 최진우 · 경희대학교 컴퓨터공학부
 
 하나의 VideoLLM이 proposer와 solver를 겸하는 zero-data self-play 프레임워크다. Proposer는 미리 정의된
 generation space 안에서 비디오 configuration(motion class, 속도, 물체 크기, 시작 위치, foreground,

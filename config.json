@@ -1,0 +1,52 @@
+{
+  "_comment": "Tunable constants. Values marked PROVISIONAL are pending the human-eye calibration procedure described in the README; they are data, not code, so calibration edits this file only.",
+
+  "margin_px": 30,
+
+  "speed_pct_min": 3.0,
+  "speed_pct_max": 7.0,
+  "_speed_comment": "Was 5.0-9.0, then 2.0-7.0. 2% was too far: it took the shortcut baseline down to 0.73 but the solver stopped reading motion at all -- r_bar 0.088 for 'down' and 0.102 for 'up' against a 0.20 chance line, with 66% of clips scoring exactly zero. Readable by eye is not the same as readable by this model. 3% is the retreat. The floor originally came down because it passed calibration step 1 -- clips at 2% are still readable as 8 frames by eye -- and the ceiling came down because speed is what drives the position shortcut. Measured over 8000 clips, position alone predicts the 5-way answer 30% of the time at 2-3% but 84% at 8-9%, near-linear in between; the band's baseline is 61.5% at 5-9%, 47.2% at 2-9%, 40.9% here. Chance is 20%. The fast end was the worst of both worlds: easiest to answer AND easiest to shortcut, so it earned the proposer almost nothing and carried a loss weight near zero anyway. The floor also widens every direction's admissible start range, which should relieve the 'up' rejection rate on its own.",
+  "_speed_comment_2": "Calibration step 1, unchanged: show 10 clips at the floor as 8 frames only; if human direction accuracy < 95%, raise the floor. At 2% the object moves 9px between neighbouring sampled frames against a 14-28px radius, so it overlaps itself heavily -- readable, but this is the binding constraint if size_px_max ever rises.",
+
+  "size_px_min": 14.0,
+  "size_px_max": 28.0,
+  "_size_comment": "PROVISIONAL. size_px is the radius of the equal-area circle; see geometry.py. Calibration step 2 checks that a 14px cutout is still identifiable.",
+
+  "static_clip_fraction": 0.10,
+
+  "supersample": 2,
+
+  "contrast_mean_delta_e_min": 25.0,
+  "contrast_p5_delta_e_min": 12.0,
+  "contrast_annulus_outer_factor": 2.0,
+  "_contrast_comment": "PROVISIONAL, CIELAB dE76. Calibration step 3. The p5 rule is what catches textured/photographic backgrounds: a black-and-white checkerboard has a mid-gray mean that looks far from yellow, yet the object is invisible over the white squares.",
+
+  "mp4_profile": "lossless_rgb",
+
+  "_r0_comment": "PROVISIONAL, all of them. R0 (self-play plumbing) constants. Answers are computed over the sampled window [0.2s, 3.7s], never the full clip, so these are stated in that frame.",
+
+  "static_threshold": 1.0,
+  "_static_threshold_comment": "PROVISIONAL. Displacement (px) across the sampled window below which the answer is 'does not move'. A moving clip covers >=157px at the 5% floor, so anything near zero is unambiguous; this only has to exclude float noise.",
+
+  "transition_window": [0.7, 3.2],
+  "_transition_window_comment": "PROVISIONAL. Segment transitions are allowed only here: one sample gap inside the first (0.2s) and last (3.7s) sampled frames. Seals the head/tail the model never sees against hidden events. Dormant while the PoC locks specs to one segment; live the moment reversal is unlocked.",
+
+  "w_qtype": { "mcq": 1.0, "open": 0.7 },
+  "open_blend": 0.0,
+  "_weights_comment": "PROVISIONAL. w_qtype multiplies the LOSS CONTRIBUTION, not the raw reward (GRPO group normalisation cancels reward scale). open_blend gates open-ended questions into the learnability signal; activate only once probe parse_fail < 5%.",
+
+  "batch_size": 16,
+  "n_rollouts": 10,
+  "_rollout_comment": "PROVISIONAL. n_rollouts must stay a multiple of 5 so the MCQ option rotations get equal weight in r-bar (5 rotations, 2 rollouts each at 10). It is NOT only a noise setting: because proposer_reward is 1-r_bar with a cliff to zero when every rollout fails, n also moves the difficulty the proposer aims at. Expected-reward peak: n=6 at p=0.30, n=10 at p=0.22, n=12 at p=0.20. Lowering n makes the loop chase easier clips.",
+
+  "palette": {
+    "_comment": "The doc references an 8-colour palette without specifying it. Chosen for mutual CIELAB separation AND separation from typical photographic backgrounds. CALIBRATED 2026-07-21: white (245,245,245) was removed. It was the only colour the contrast rule ever fired on for primitives (37% rejection vs 0-1% for the rest), because photographs are full of bright regions -- sky, walls, specular highlights. The remaining 7 sit at mean dE 54-86 against real backgrounds.",
+    "yellow": [255, 220, 0],
+    "blue": [60, 110, 255],
+    "red": [230, 40, 40],
+    "green": [40, 190, 70],
+    "magenta": [230, 60, 200],
+    "cyan": [40, 220, 230],
+    "orange": [255, 130, 20]
+  }
+}

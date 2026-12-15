@@ -1,0 +1,10 @@
+/src/
+/scripts/
+/outputs/
+/logs/
+/.runs/
+/configs/*
+!/configs/benchmarks/
+/configs/benchmarks/*
+!/configs/benchmarks/R2R_video_4way_1500_mid_nas.yaml
+!/configs/benchmarks/R2R_video_1500_nodelocal.yaml

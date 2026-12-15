@@ -1,0 +1,3338 @@
+[
+ {
+  "spec_version": "0.3",
+  "seed": 81938833,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "plain",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "circle",
+     "color": [
+      255,
+      130,
+      20
+     ],
+     "asset_id": null,
+     "size_px": 19.92
+    },
+    "start_xy": [
+     285.66291456,
+     556.173312
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       80.39808000000001,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 792447926,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "plain",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "square",
+     "color": [
+      40,
+      220,
+      230
+     ],
+     "asset_id": null,
+     "size_px": 22.81
+    },
+    "start_xy": [
+     612.3333825000759,
+     605.9022040622698
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       -67.02976,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 94103310,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "plain",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "triangle",
+     "color": [
+      255,
+      130,
+      20
+     ],
+     "asset_id": null,
+     "size_px": 22.62
+    },
+    "start_xy": [
+     508.0669262141416,
+     571.8353389815757
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       -59.825919999999996
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 518787001,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "texture",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": "gradient",
+   "texture_params": {
+    "angle_deg": 51.03050584285246,
+    "gamma": 0.8429689903585302,
+    "color_a": [
+     246,
+     108,
+     163
+    ],
+    "color_b": [
+     211,
+     204,
+     243
+    ]
+   }
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "circle",
+     "color": [
+      40,
+      220,
+      230
+     ],
+     "asset_id": null,
+     "size_px": 19.31
+    },
+    "start_xy": [
+     519.727714,
+     598.338214
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": true
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 566206347,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "texture",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": "dot_grid",
+   "texture_params": {
+    "pitch_px": 80,
+    "dot_r_px": 17.40341694766894,
+    "phase_xy": [
+     44.60580422349529,
+     50.18828533718232
+    ],
+    "bg": [
+     148,
+     139,
+     111
+    ],
+    "fg": [
+     215,
+     110,
+     88
+    ]
+   }
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "square",
+     "color": [
+      40,
+      220,
+      230
+     ],
+     "asset_id": null,
+     "size_px": 24.61
+    },
+    "start_xy": [
+     315.7805350361108,
+     489.67002684120195
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       44.85376,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 167289965,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "texture",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": "checkerboard",
+   "texture_params": {
+    "cell_px": 60,
+    "phase_xy": [
+     86.61461953663901,
+     58.8345602660213
+    ],
+    "color_a": [
+     132,
+     239,
+     12
+    ],
+    "color_b": [
+     246,
+     199,
+     20
+    ]
+   }
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "cutout",
+     "shape": "circle",
+     "color": [
+      230,
+      40,
+      40
+     ],
+     "asset_id": "fg_dining_table_000119091",
+     "size_px": 26.17
+    },
+    "start_xy": [
+     601.06096,
+     614.517647232
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       -79.45728000000001
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 333709091,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "real_crop",
+   "asset_id": "bg_ocean_00000766",
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "circle",
+     "color": [
+      230,
+      60,
+      200
+     ],
+     "asset_id": null,
+     "size_px": 27.71
+    },
+    "start_xy": [
+     602.1175720000001,
+     382.18392616
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       46.97728000000001
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 545579534,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "real_crop",
+   "asset_id": "bg_oast_house_00001046",
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "square",
+     "color": [
+      40,
+      220,
+      230
+     ],
+     "asset_id": null,
+     "size_px": 27.43
+    },
+    "start_xy": [
+     541.8574968095004,
+     319.8557849682537
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": true
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 650306564,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "real_crop",
+   "asset_id": "bg_gazebo-exterior_00000358",
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "cutout",
+     "shape": "circle",
+     "color": [
+      40,
+      220,
+      230
+     ],
+     "asset_id": "fg_umbrella_000279679",
+     "size_px": 24.97
+    },
+    "start_xy": [
+     577.72074496,
+     526.7341739999999
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       -65.5872,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 450939576,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "plain",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "circle",
+     "color": [
+      255,
+      220,
+      0
+     ],
+     "asset_id": null,
+     "size_px": 22.87
+    },
+    "start_xy": [
+     510.257094,
+     602.8498348
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       -45.85728
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 2037916112,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "plain",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "square",
+     "color": [
+      60,
+      110,
+      255
+     ],
+     "asset_id": null,
+     "size_px": 20.11
+    },
+    "start_xy": [
+     311.74798770170196,
+     331.90130662401737
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       60.46208
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1430371312,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "plain",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "triangle",
+     "color": [
+      230,
+      60,
+      200
+     ],
+     "asset_id": null,
+     "size_px": 27.24
+    },
+    "start_xy": [
+     494.49237114738764,
+     392.22735124589315
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": true
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1144500752,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "plain",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "cutout",
+     "shape": "circle",
+     "color": [
+      60,
+      110,
+      255
+     ],
+     "asset_id": "fg_broccoli_001055847",
+     "size_px": 25.11
+    },
+    "start_xy": [
+     363.14186312,
+     478.56909
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       51.95008,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1580267479,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "texture",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": "checkerboard",
+   "texture_params": {
+    "cell_px": 90,
+    "phase_xy": [
+     62.348635602499016,
+     67.17529553616463
+    ],
+    "color_a": [
+     30,
+     170,
+     181
+    ],
+    "color_b": [
+     36,
+     151,
+     116
+    ]
+   }
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "circle",
+     "color": [
+      255,
+      220,
+      0
+     ],
+     "asset_id": null,
+     "size_px": 20.34
+    },
+    "start_xy": [
+     594.9758810559999,
+     389.059796
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       -66.51008,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 896763694,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "texture",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": "stripes",
+   "texture_params": {
+    "period_px": 24,
+    "angle_deg": 8.13079115202064,
+    "duty": 0.6089713568402217,
+    "color_a": [
+     78,
+     65,
+     45
+    ],
+    "color_b": [
+     39,
+     15,
+     91
+    ]
+   }
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "square",
+     "color": [
+      60,
+      110,
+      255
+     ],
+     "asset_id": null,
+     "size_px": 16.65
+    },
+    "start_xy": [
+     481.3106582936753,
+     595.9860279765337
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       -76.67072
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1914258486,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "texture",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": "checkerboard",
+   "texture_params": {
+    "cell_px": 115,
+    "phase_xy": [
+     124.7951473740401,
+     121.26278276651905
+    ],
+    "color_a": [
+     37,
+     2,
+     53
+    ],
+    "color_b": [
+     255,
+     38,
+     190
+    ]
+   }
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "triangle",
+     "color": [
+      255,
+      130,
+      20
+     ],
+     "asset_id": null,
+     "size_px": 23.08
+    },
+    "start_xy": [
+     550.8649499301177,
+     297.52458288432445
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       70.97216
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 194783422,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "texture",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": "gradient",
+   "texture_params": {
+    "angle_deg": 165.62802801995318,
+    "gamma": 1.0603356160684059,
+    "color_a": [
+     154,
+     203,
+     11
+    ],
+    "color_b": [
+     12,
+     130,
+     18
+    ]
+   }
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "cutout",
+     "shape": "circle",
+     "color": [
+      60,
+      110,
+      255
+     ],
+     "asset_id": "fg_chair_000103394",
+     "size_px": 14.34
+    },
+    "start_xy": [
+     287.74328,
+     570.599984
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": true
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 614452107,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "real_crop",
+   "asset_id": "bg_elevator-door_00000343",
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "circle",
+     "color": [
+      230,
+      60,
+      200
+     ],
+     "asset_id": null,
+     "size_px": 26.98
+    },
+    "start_xy": [
+     294.69049008,
+     597.3826879999999
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       72.25344,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1530586359,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "real_crop",
+   "asset_id": "bg_pantry_00000066",
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "square",
+     "color": [
+      255,
+      220,
+      0
+     ],
+     "asset_id": null,
+     "size_px": 20.46
+    },
+    "start_xy": [
+     560.1567886903035,
+     446.6868138965459
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       -58.36544000000001,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 103462405,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "real_crop",
+   "asset_id": "bg_marsh_00000384",
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "triangle",
+     "color": [
+      230,
+      40,
+      40
+     ],
+     "asset_id": null,
+     "size_px": 22.1
+    },
+    "start_xy": [
+     509.6178907555445,
+     497.6693813293769
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       -49.29792
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 46959522,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "plain",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "circle",
+     "color": [
+      40,
+      190,
+      70
+     ],
+     "asset_id": null,
+     "size_px": 24.22
+    },
+    "start_xy": [
+     400.86907199999996,
+     400.15599599999996
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": true
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1241515231,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "plain",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "square",
+     "color": [
+      60,
+      110,
+      255
+     ],
+     "asset_id": null,
+     "size_px": 15.89
+    },
+    "start_xy": [
+     281.9595535216262,
+     461.36971558589875
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       54.0736,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 845805025,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "plain",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "triangle",
+     "color": [
+      40,
+      220,
+      230
+     ],
+     "asset_id": null,
+     "size_px": 14.56
+    },
+    "start_xy": [
+     580.69951064783,
+     586.2854608663386
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       -52.917759999999994,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1535148870,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "texture",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": "gradient",
+   "texture_params": {
+    "angle_deg": 257.4418150631704,
+    "gamma": 1.3394699568629542,
+    "color_a": [
+     33,
+     224,
+     241
+    ],
+    "color_b": [
+     122,
+     22,
+     123
+    ]
+   }
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "circle",
+     "color": [
+      230,
+      60,
+      200
+     ],
+     "asset_id": null,
+     "size_px": 21.45
+    },
+    "start_xy": [
+     500.11010000000005,
+     325.17249463999997
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       55.69536
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1849575206,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "texture",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": "stripes",
+   "texture_params": {
+    "period_px": 56,
+    "angle_deg": 23.328569801613103,
+    "duty": 0.45822473655127316,
+    "color_a": [
+     68,
+     99,
+     221
+    ],
+    "color_b": [
+     89,
+     89,
+     47
+    ]
+   }
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "square",
+     "color": [
+      40,
+      190,
+      70
+     ],
+     "asset_id": null,
+     "size_px": 19.47
+    },
+    "start_xy": [
+     608.5414419484059,
+     520.6557719529866
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": true
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 865890146,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "texture",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": "dot_grid",
+   "texture_params": {
+    "pitch_px": 55,
+    "dot_r_px": 8.003238997124235,
+    "phase_xy": [
+     42.9714846088946,
+     11.830506673701576
+    ],
+    "bg": [
+     148,
+     69,
+     169
+    ],
+    "fg": [
+     202,
+     170,
+     174
+    ]
+   }
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "triangle",
+     "color": [
+      230,
+      40,
+      40
+     ],
+     "asset_id": null,
+     "size_px": 14.7
+    },
+    "start_xy": [
+     283.0768147835811,
+     344.3920065092633
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       74.76224,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 145861787,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "real_crop",
+   "asset_id": "bg_embassy_00000177",
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "circle",
+     "color": [
+      255,
+      130,
+      20
+     ],
+     "asset_id": null,
+     "size_px": 16.95
+    },
+    "start_xy": [
+     470.23748,
+     525.85177256
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       -56.3136
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1592086103,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "real_crop",
+   "asset_id": "bg_ice_shelf_00000158",
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "square",
+     "color": [
+      60,
+      110,
+      255
+     ],
+     "asset_id": null,
+     "size_px": 24.23
+    },
+    "start_xy": [
+     478.304683153467,
+     318.48109094541803
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       69.95967999999999
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1806837207,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "real_crop",
+   "asset_id": "bg_office_cubicles_00000616",
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "triangle",
+     "color": [
+      230,
+      40,
+      40
+     ],
+     "asset_id": null,
+     "size_px": 23.81
+    },
+    "start_xy": [
+     421.7541836843449,
+     535.6220972930541
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": true
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1368801953,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "plain",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "circle",
+     "color": [
+      40,
+      190,
+      70
+     ],
+     "asset_id": null,
+     "size_px": 20.39
+    },
+    "start_xy": [
+     597.9822964,
+     584.5616259999999
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       -59.64672,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 136815921,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "plain",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "square",
+     "color": [
+      40,
+      220,
+      230
+     ],
+     "asset_id": null,
+     "size_px": 15.58
+    },
+    "start_xy": [
+     409.8601222490995,
+     552.9117733907865
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       -62.272000000000006
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1129847956,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "plain",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "triangle",
+     "color": [
+      230,
+      40,
+      40
+     ],
+     "asset_id": null,
+     "size_px": 23.23
+    },
+    "start_xy": [
+     397.795891384438,
+     294.4920409648072
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       77.76384
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1805238878,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "plain",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "cutout",
+     "shape": "circle",
+     "color": [
+      40,
+      190,
+      70
+     ],
+     "asset_id": "fg_handbag_001173440",
+     "size_px": 14.46
+    },
+    "start_xy": [
+     326.487328,
+     423.76210000000003
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": true
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 32872378,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "texture",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": "checkerboard",
+   "texture_params": {
+    "cell_px": 80,
+    "phase_xy": [
+     86.02139606405063,
+     55.62580658977883
+    ],
+    "color_a": [
+     108,
+     237,
+     72
+    ],
+    "color_b": [
+     30,
+     169,
+     188
+    ]
+   }
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "circle",
+     "color": [
+      60,
+      110,
+      255
+     ],
+     "asset_id": null,
+     "size_px": 24.24
+    },
+    "start_xy": [
+     385.92317696,
+     484.02307199999996
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       45.8304,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1167717450,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "texture",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": "dot_grid",
+   "texture_params": {
+    "pitch_px": 85,
+    "dot_r_px": 10.648710016041354,
+    "phase_xy": [
+     46.465579952043925,
+     53.6286523540826
+    ],
+    "bg": [
+     143,
+     198,
+     43
+    ],
+    "fg": [
+     187,
+     38,
+     89
+    ]
+   }
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "square",
+     "color": [
+      40,
+      190,
+      70
+     ],
+     "asset_id": null,
+     "size_px": 22.96
+    },
+    "start_xy": [
+     613.0742986525701,
+     345.89162522232806
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       -61.83296,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1768252944,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "texture",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": "dot_grid",
+   "texture_params": {
+    "pitch_px": 82,
+    "dot_r_px": 24.458890592114653,
+    "phase_xy": [
+     2.2387344195012355,
+     60.3337776420916
+    ],
+    "bg": [
+     33,
+     246,
+     28
+    ],
+    "fg": [
+     179,
+     75,
+     93
+    ]
+   }
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "triangle",
+     "color": [
+      230,
+      40,
+      40
+     ],
+     "asset_id": null,
+     "size_px": 27.76
+    },
+    "start_xy": [
+     356.9289302730909,
+     564.2255578922549
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       -61.6896
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 1986582637,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "texture",
+   "asset_id": null,
+   "gray": 120,
+   "texture_kind": "dot_grid",
+   "texture_params": {
+    "pitch_px": 103,
+    "dot_r_px": 18.070667757037267,
+    "phase_xy": [
+     42.531411859144534,
+     81.29959875737418
+    ],
+    "bg": [
+     4,
+     218,
+     71
+    ],
+    "fg": [
+     160,
+     1,
+     170
+    ]
+   }
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "cutout",
+     "shape": "circle",
+     "color": [
+      40,
+      220,
+      230
+     ],
+     "asset_id": "fg_sheep_000061097",
+     "size_px": 26.78
+    },
+    "start_xy": [
+     597.9628960000001,
+     336.591466368
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       45.57056
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 2125126966,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "real_crop",
+   "asset_id": "bg_canyon_00000007",
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "circle",
+     "color": [
+      40,
+      190,
+      70
+     ],
+     "asset_id": null,
+     "size_px": 22.67
+    },
+    "start_xy": [
+     490.112914,
+     518.2795659999999
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": true
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 2114574789,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "real_crop",
+   "asset_id": "bg_arena-hockey_00000053",
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "square",
+     "color": [
+      60,
+      110,
+      255
+     ],
+     "asset_id": null,
+     "size_px": 23.68
+    },
+    "start_xy": [
+     357.4774278039365,
+     545.3440691756857
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       52.81024,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ },
+ {
+  "spec_version": "0.3",
+  "seed": 227795180,
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "primitive_tag": "translation",
+  "render": {
+   "out_w": 448,
+   "out_h": 448,
+   "world_w": 896,
+   "world_h": 896,
+   "fps": 10,
+   "duration_s": 4.0,
+   "frames_sampled": 8
+  },
+  "background": {
+   "type": "real_crop",
+   "asset_id": "bg_playroom_00000094",
+   "gray": 120,
+   "texture_kind": null,
+   "texture_params": null
+  },
+  "objects": [
+   {
+    "id": "obj1",
+    "appearance": {
+     "type": "primitive",
+     "shape": "triangle",
+     "color": [
+      40,
+      190,
+      70
+     ],
+     "asset_id": null,
+     "size_px": 18.38
+    },
+    "start_xy": [
+     610.3027190588207,
+     400.723853164556
+    ],
+    "segments": [
+     {
+      "t0": 0.0,
+      "t1": 4.0,
+      "velocity_xy": [
+       -79.3856,
+       0.0
+      ]
+     }
+    ],
+    "angular_velocity": 0.0,
+    "radius_rate": 0.0
+   }
+  ],
+  "camera": {
+   "segments": [
+    {
+     "t0": 0.0,
+     "t1": 4.0,
+     "velocity_xy": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "start_center_xy": [
+    448.0,
+    448.0
+   ]
+  },
+  "occluders": [],
+  "maze": null,
+  "meta": {
+   "condition": "selfplay",
+   "canonicalize": [],
+   "is_static": false
+  }
+ }
+]

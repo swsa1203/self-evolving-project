@@ -1,0 +1,11 @@
+# Motion World Generator — pinned runtime deps.
+# The determinism guarantee ("same spec -> identical pixels") is only meaningful
+# relative to a recorded toolchain, so these are pinned exactly and echoed into
+# every generated manifest. See README "Determinism".
+numpy==2.1.3
+Pillow==11.0.0
+imageio==2.36.1
+imageio-ffmpeg==0.5.1
+
+# Test-only
+pytest==8.3.4

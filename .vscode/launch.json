@@ -1,0 +1,229 @@
+{
+    // 사용 설명서: doc/debugging_arm_pipeline.md
+    //
+    // 구성이 두 종류다.
+    //
+    // (1) "ARM n 파이프라인 디버그" — 지금 캠페인이 도는 jobs/arm_2b.sh 를 그대로
+    //     디버깅한다. F5 한 번이면 학습이 뜨고 디버거가 알아서 붙는다. arm 설정을
+    //     여기 베끼지 않고 arm_2b.sh 를 호출하므로 실험 정의와 절대 어긋나지 않는다.
+    //     실제로 도는 것: azr/scripts/debug/arm_debug.sh -> jobs/arm_2b.sh.
+    //
+    // (2) "Video-AZR 0.8B / 2B: 잡과 동일" — 리팩터 이전 잡을 재현하는 옛 구성.
+    //     여기에는 인자를 직접 적어 두었으므로 jobs/*.sh 를 고치면 같이 손봐야 한다.
+    //     공통 기본값은 전부 video_azr/configs/video_azr_trainer.yaml에서 온다.
+    //
+    // 어느 쪽이든 잡과 의도적으로 다른 것은 셋뿐이다:
+    //   1. 체크포인트가 debug_* (또는 *-debug) 폴더로 감 + resume_mode=disable
+    //      (디버그 런이 캠페인 체크포인트를 덮어쓰거나 이어받으면 안 됨)
+    //   2. 실험 이름에 -debug, wandb 끔
+    //   3. VIDEOAZR_DEBUGPY=1: Ray actor가 127.0.0.1:5678에 디버거 리스너를 열음.
+    //      학습 루프는 드라이버가 아니라 이 actor 안에서 돌기 때문에 필요한 훅이다
+    //      (main_video_azr.py:_maybe_start_debugpy).
+    "version": "0.2.0",
+    "configurations": [
+        {
+            // ▼▼ arm_2b.sh 파이프라인 디버깅 — F5 한 번이면 끝난다 ▼▼
+            //
+            // 사용법: 이 구성을 고르고 F5 -> GPU 번호를 묻는 창이 뜬다 -> 입력 ->
+            //   터미널에서 학습이 뜨고, actor 가 디버거를 열면 VSCode 가 알아서 붙는다.
+            //   자세한 설명과 브레이크포인트 추천 위치: doc/debugging_arm_pipeline.md
+            //
+            // 왜 launch 가 아니라 attach 인가: 학습 루프(fit -> _motion_step ->
+            // environment/rewards/advantage)는 드라이버가 아니라 Ray actor 프로세스
+            // 안에서 돈다. 드라이버를 launch 로 잡아봐야 트레이너에는 안 걸린다.
+            // preLaunchTask 가 실제 런을 띄우고 "[debugpy] ... listening" 줄을
+            // 기다렸다가 여기로 넘겨준다(tasks.json 참고).
+            //
+            // 도는 것은 azr/scripts/debug/arm_debug.sh -> jobs/arm_2b.sh 이다.
+            // arm 설정을 여기에 베끼지 않았다는 뜻이고, arm_2b.sh 를 고치면 디버그
+            // 런도 자동으로 따라온다. 다른 것은 배치 크기와 스텝 수뿐이다.
+            "name": "ARM 0 (legacy) 파이프라인 디버그",
+            "type": "debugpy",
+            "request": "attach",
+            "justMyCode": false,
+            "preLaunchTask": "videoazr: ARM 0 디버그 런",
+            "connect": { "host": "localhost", "port": 5678 },
+            "pathMappings": [
+                { "localRoot": "${workspaceFolder}", "remoteRoot": "${workspaceFolder}" }
+            ]
+        },
+        {
+            "name": "ARM 1 (보상 4단) 파이프라인 디버그",
+            "type": "debugpy",
+            "request": "attach",
+            "justMyCode": false,
+            "preLaunchTask": "videoazr: ARM 1 디버그 런",
+            "connect": { "host": "localhost", "port": 5678 },
+            "pathMappings": [
+                { "localRoot": "${workspaceFolder}", "remoteRoot": "${workspaceFolder}" }
+            ]
+        },
+        {
+            // 지금 캠페인이 도는 arm. 클래스 조건화/클래스별 버퍼/클래스별 advantage/
+            // 롤아웃 1회가 전부 켜져 있어 새 코드 경로가 제일 많이 지나간다.
+            "name": "ARM 2 (구조 패키지) 파이프라인 디버그",
+            "type": "debugpy",
+            "request": "attach",
+            "justMyCode": false,
+            "preLaunchTask": "videoazr: ARM 2 디버그 런",
+            "connect": { "host": "localhost", "port": 5678 },
+            "pathMappings": [
+                { "localRoot": "${workspaceFolder}", "remoteRoot": "${workspaceFolder}" }
+            ]
+        },
+        {
+            // 가중치 로딩/LoRA 부착/FSDP 샤딩 안쪽을 볼 때. 먼저 이 구성으로 5678 에
+            // 붙고(트레이너), 워커가 "listening on 127.0.0.1:5679" 를 찍으면 아래
+            // "FSDP worker에 ATTACH (:5679)" 구성으로 한 번 더 붙는다.
+            "name": "ARM 2 파이프라인 디버그 (FSDP 워커까지)",
+            "type": "debugpy",
+            "request": "attach",
+            "justMyCode": false,
+            "preLaunchTask": "videoazr: ARM 2 디버그 런 (FSDP 워커까지 정지)",
+            "connect": { "host": "localhost", "port": 5678 },
+            "pathMappings": [
+                { "localRoot": "${workspaceFolder}", "remoteRoot": "${workspaceFolder}" }
+            ]
+        },
+        {
+            // GPU 도 Ray 도 모델도 없이 스텝 배선만 훑는다. 몇 초면 끝나고 브레이크포인트가
+            // 그냥 걸리므로, "이 값이 어디서 오나"를 확인하는 용도로는 위 구성들보다 낫다.
+            "name": "스텝 dry-run (GPU 없이, 가장 빠름)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/azr/scripts/debug/step_dryrun.py",
+            "python": "/data/lwi2765/anaconda3/envs/videoazr/bin/python",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/azr:${workspaceFolder}/azr/verl:${workspaceFolder}",
+                "PYTHONUNBUFFERED": "1"
+            },
+            "args": ["--class-conditioned", "--per-class-buffer", "--bs", "10"]
+        },
+        {
+            // 배치 기하는 24GB 카드에서 OOM 없이 완주 확인된 잡 181706 기준
+            // (train_0p8b.sh와 동일): 배치 8, actor 마이크로 1, log_prob 마이크로 2.
+            "name": "Video-AZR 0.8B: 잡과 동일 (1 GPU)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "video_azr.main_video_azr",
+            "python": "/data/lwi2765/anaconda3/envs/videoazr/bin/python",
+            "cwd": "${workspaceFolder}/azr",
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/azr:${workspaceFolder}/azr/verl:${workspaceFolder}",
+                "PYTHONUNBUFFERED": "1",
+                "TOKENIZERS_PARALLELISM": "false",
+                "HF_HUB_OFFLINE": "1",
+                "TRANSFORMERS_OFFLINE": "1",
+                "WANDB_MODE": "disabled",
+                "VIDEOAZR_DEBUGPY": "1",
+                "VIDEOAZR_DEBUGPY_PORT": "5678",
+                "VIDEOAZR_DEBUGPY_WAIT": "1",
+                "VIDEOAZR_DEBUGPY_WORKER": "0",
+                "PYTORCH_ALLOC_CONF": "expandable_segments:True"
+            },
+            "args": [
+                "motion.config_path=${workspaceFolder}/azr/data/motionworld/config.json",
+                "motion.asset_root=${workspaceFolder}/azr/data/motionworld/assets",
+                "actor_rollout_ref.model.path=/data/lwi2765/ckpts/Qwen3.5-0.8B-Base-chat",
+                "actor_rollout_ref.model.lora_rank=16",
+                "actor_rollout_ref.model.lora_alpha=32",
+                "actor_rollout_ref.rollout.gpu_memory_utilization=0.55",
+                "actor_rollout_ref.rollout.free_cache_engine=True",
+                "data.train_batch_size=8",
+                "actor_rollout_ref.actor.ppo_mini_batch_size=8",
+                "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu=1",
+                "actor_rollout_ref.rollout.log_prob_micro_batch_size_per_gpu=2",
+                "actor_rollout_ref.ref.log_prob_micro_batch_size_per_gpu=2",
+                "trainer.val_before_train=True",
+                "trainer.logger=[console]",
+                "trainer.experiment_name=main-0p8b-debug",
+                "trainer.default_local_dir=${workspaceFolder}/azr/checkpoints/debug_0p8b",
+                "trainer.resume_mode=disable"
+            ]
+        },
+        {
+            "name": "Video-AZR 2B: 잡과 동일 (5 GPU, vll7 전용)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "video_azr.main_video_azr",
+            "python": "/data/lwi2765/anaconda3/envs/videoazr/bin/python",
+            "cwd": "${workspaceFolder}/azr",
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/azr:${workspaceFolder}/azr/verl:${workspaceFolder}",
+                "PYTHONUNBUFFERED": "1",
+                "TOKENIZERS_PARALLELISM": "false",
+                "HF_HUB_OFFLINE": "1",
+                "TRANSFORMERS_OFFLINE": "1",
+                "WANDB_MODE": "disabled",
+                "VIDEOAZR_DEBUGPY": "1",
+                "VIDEOAZR_DEBUGPY_PORT": "5678",
+                "VIDEOAZR_DEBUGPY_WAIT": "1",
+                "VIDEOAZR_DEBUGPY_WORKER": "0"
+            },
+            "args": [
+                "motion.config_path=${workspaceFolder}/azr/data/motionworld/config.json",
+                "motion.asset_root=${workspaceFolder}/azr/data/motionworld/assets",
+                "actor_rollout_ref.model.path=/data/mreraser/models--Qwen--Qwen3-VL-2B-Instruct/snapshots/89644892e4d85e24eaac8bacfd4f463576704203",
+                "actor_rollout_ref.model.lora_rank=16",
+                "actor_rollout_ref.model.lora_alpha=32",
+                "actor_rollout_ref.rollout.gpu_memory_utilization=0.45",
+                "actor_rollout_ref.rollout.free_cache_engine=False",
+                "data.train_batch_size=10",
+                "actor_rollout_ref.actor.ppo_mini_batch_size=10",
+                "trainer.n_gpus_per_node=5",
+                "actor_rollout_ref.rollout.log_prob_micro_batch_size_per_gpu=2",
+                "actor_rollout_ref.ref.log_prob_micro_batch_size_per_gpu=2",
+                "actor_rollout_ref.rollout.max_model_len=4608",
+                "actor_rollout_ref.rollout.checkpoint_engine.update_weights_bucket_megabytes=4096",
+                "trainer.total_training_steps=100",
+                "trainer.val_before_train=True",
+                "trainer.logger=[console]",
+                "trainer.experiment_name=main-2b-debug",
+                "trainer.default_local_dir=${workspaceFolder}/azr/checkpoints/debug_2b",
+                "trainer.resume_mode=disable"
+            ]
+        },
+        {
+            // 모델 로딩 내부(가중치 로드, LoRA 적용, FSDP 샤딩)까지 보려면:
+            // launch 구성의 VIDEOAZR_DEBUGPY_WORKER를 "1"로 바꾸고 실행 →
+            // 워커가 "listening on 127.0.0.1:5679"를 찍으면 이 구성으로 접속.
+            "name": "Video-AZR: FSDP worker에 ATTACH (:5679)",
+            "type": "debugpy",
+            "request": "attach",
+            "justMyCode": false,
+            "connect": {
+                "host": "localhost",
+                "port": 5679
+            },
+            "pathMappings": [
+                {
+                    "localRoot": "${workspaceFolder}",
+                    "remoteRoot": "${workspaceFolder}"
+                }
+            ]
+        },
+        {
+            "name": "Video-AZR: actor에 ATTACH (:5678)",
+            "type": "debugpy",
+            "request": "attach",
+            "justMyCode": false,
+            "connect": {
+                "host": "localhost",
+                "port": 5678
+            },
+            "pathMappings": [
+                {
+                    "localRoot": "${workspaceFolder}",
+                    "remoteRoot": "${workspaceFolder}"
+                }
+            ]
+        }
+    ]
+}

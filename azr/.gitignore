@@ -1,0 +1,9 @@
+checkpoints/
+outputs/
+**/__pycache__/
+*.pyc
+*.log
+# Evaluation result data (large, regenerable by the scripts that made them).
+# The pre-harness eval/modirect/*.yaml configs were deleted on 2026-12-15.
+eval/modirect/outputs*/
+eval/zeroshot_val_predictions.json

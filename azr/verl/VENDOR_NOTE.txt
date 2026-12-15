@@ -1,0 +1,4 @@
+vendored from https://github.com/volcengine/verl.git
+base commit: 11c94ad2354456d9bfa93c558e05e9430cd731b2
+local patches: verl/utils/attention_utils.py (+ _bert_padding_fallback.py)
+policy A (vendored-tracked): edit here directly; re-sync from upstream is manual.

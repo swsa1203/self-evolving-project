@@ -1,0 +1,78 @@
+{
+  "background": {
+    "asset_id": null,
+    "gray": 120,
+    "texture_kind": null,
+    "texture_params": null,
+    "type": "plain"
+  },
+  "camera": {
+    "segments": [
+      {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "start_center_xy": [
+      448.0,
+      448.0
+    ]
+  },
+  "env_tag": "E1",
+  "level_tag": "L0",
+  "maze": null,
+  "meta": {
+    "canonicalize": [],
+    "condition": "uniform",
+    "is_static": false
+  },
+  "objects": [
+    {
+      "angular_velocity": 0.0,
+      "appearance": {
+        "asset_id": null,
+        "color": [
+          255,
+          220,
+          0
+        ],
+        "shape": "circle",
+        "size_px": 22.0,
+        "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+        {
+          "t0": 0.0,
+          "t1": 4.0,
+          "velocity_xy": [
+            58.0,
+            0.0
+          ]
+        }
+      ],
+      "start_xy": [
+        280.0,
+        470.0
+      ]
+    }
+  ],
+  "occluders": [],
+  "primitive_tag": "translation",
+  "render": {
+    "duration_s": 4.0,
+    "fps": 10,
+    "frames_sampled": 8,
+    "out_h": 448,
+    "out_w": 448,
+    "world_h": 896,
+    "world_w": 896
+  },
+  "seed": 8841,
+  "spec_version": "0.3"
+}

@@ -1,0 +1,4889 @@
+{
+ "cases": {
+  "circle_d4_flip_h": {
+   "frames_sha256": "d18e49b0f1f5909f5447c13457d173969a50ee258b6e761fce010f24eea6606f",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 133.50134877653306,
+      "color_a": [
+       185,
+       108,
+       27
+      ],
+      "color_b": [
+       121,
+       180,
+       83
+      ],
+      "duty": 0.48920005313299586,
+      "period_px": 41
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [
+      "flip_h"
+     ],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 26.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 20030,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_d4_flip_v": {
+   "frames_sha256": "b545d1d6d05d104f4e3f1ee2bcea2c8a61ad2307fbb7c5c4d668c2bb066bd0d5",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 55.64713329542866,
+      "color_a": [
+       119,
+       159,
+       101
+      ],
+      "color_b": [
+       70,
+       79,
+       167
+      ],
+      "duty": 0.6397670969178828,
+      "period_px": 34
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [
+      "flip_v"
+     ],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 26.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 20031,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_d4_rot180": {
+   "frames_sha256": "06f53d0fe8c9784f160d457357d633e8b6fbfe9e3655da905ae36445cd7d30b4",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 26.04530131065487,
+      "color_a": [
+       242,
+       14,
+       52
+      ],
+      "color_b": [
+       171,
+       16,
+       94
+      ],
+      "duty": 0.4099111392387258,
+      "period_px": 31
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [
+      "rot180"
+     ],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 26.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 20033,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_d4_rot270": {
+   "frames_sha256": "a45ea8eb7350eb49d11a164be84470b72b398f3c4bc07f44a8d865be59e8c291",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 64.13832365050934,
+      "color_a": [
+       150,
+       214,
+       187
+      ],
+      "color_b": [
+       201,
+       31,
+       186
+      ],
+      "duty": 0.636438396717957,
+      "period_px": 85
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [
+      "rot270"
+     ],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 26.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 20034,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_d4_rot90": {
+   "frames_sha256": "817c78b86baf79fcf591cc5cb4e36f408b0fa4dc5dbcbc8088847d82a09c3b8a",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 170.42451542710714,
+      "color_a": [
+       33,
+       33,
+       30
+      ],
+      "color_b": [
+       87,
+       212,
+       220
+      ],
+      "duty": 0.41895084703808017,
+      "period_px": 63
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [
+      "rot90"
+     ],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 26.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 20032,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_down_plain": {
+   "frames_sha256": "82025b7f4ead9b4e63f9e1acd334852935a3f6927e7eeda3e7d977a1182ae217",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       300.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10006,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_down_texture_gradient": {
+   "frames_sha256": "ef996a44779e9edb7105c9f3007b00f7c203823ff8bdebf509a3ebdca4c6d5cd",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "gradient",
+     "texture_params": {
+      "angle_deg": 251.04612285626342,
+      "color_a": [
+       101,
+       101,
+       35
+      ],
+      "color_b": [
+       128,
+       140,
+       251
+      ],
+      "gamma": 0.8356804920958105
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       300.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10007,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_left_plain": {
+   "frames_sha256": "7936a87349f88e33b4a800d9e29f370feda5cfe96bce06ffe391d203b0894f56",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         -58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       596.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10002,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_left_texture_gradient": {
+   "frames_sha256": "fd57b5054153c4423578a6863e861407a666411071b5a5683a76a4df506501ef",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "gradient",
+     "texture_params": {
+      "angle_deg": 69.09813671770567,
+      "color_a": [
+       171,
+       24,
+       36
+      ],
+      "color_b": [
+       79,
+       245,
+       202
+      ],
+      "gamma": 1.3614331991227804
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         -58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       596.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10003,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_right_plain": {
+   "frames_sha256": "3fbc627194c0365fffbf1cc7587d5e6112fcda7a0e034657c5e0ec9604aa0b83",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10000,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_right_texture_stripes": {
+   "frames_sha256": "4fe067ecc01479ead1d5f525ca9b6f6d0ccd740916209714f8fd20928ab59743",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 59.280054217179895,
+      "color_a": [
+       197,
+       94,
+       252
+      ],
+      "color_b": [
+       184,
+       10,
+       245
+      ],
+      "duty": 0.4904834056033231,
+      "period_px": 82
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10001,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_size14": {
+   "frames_sha256": "a4216b82c8987e637122816a80fc7916ff7aef86f7d4953993613d100527378d",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 14.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       300.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 30045,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_size28": {
+   "frames_sha256": "dd7e5dc19bbb5ba921e87c7cdebd1144cf789e79b325e62482910fd2b618d4b2",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 28.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       300.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 30046,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_static_plain": {
+   "frames_sha256": "c2bbbd4692733e50bc688d4565daa0f79fac69257fc2445362f305d9a4562cad",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": true
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10008,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_static_texture_stripes": {
+   "frames_sha256": "91079242280aef2eb7f80e0a9c75f905c4259e7b613c79cf59b62811ec7ad072",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 46.553113625130564,
+      "color_a": [
+       232,
+       176,
+       244
+      ],
+      "color_b": [
+       254,
+       34,
+       9
+      ],
+      "duty": 0.36297560007675345,
+      "period_px": 24
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": true
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10009,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_up_plain": {
+   "frames_sha256": "32193c16eace3977253423e5abef4c4c8586740fe368600206f2b11cc51745a9",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         -58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       596.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10004,
+    "spec_version": "0.3"
+   }
+  },
+  "circle_up_texture_stripes": {
+   "frames_sha256": "0e1d99d7418b89c70205ccf066a8c046d8a2e177d2d2bd07dd0b2e7b7d697577",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 131.78592038894723,
+      "color_a": [
+       152,
+       27,
+       106
+      ],
+      "color_b": [
+       234,
+       84,
+       133
+      ],
+      "duty": 0.6391414747104912,
+      "period_px": 72
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        220,
+        0
+       ],
+       "shape": "circle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         -58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       596.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10005,
+    "spec_version": "0.3"
+   }
+  },
+  "square_d4_flip_h": {
+   "frames_sha256": "794db4efcc445f3081c0a6a1026c85fa261d237a41051efce15b6af1436a701f",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 159.5440764723888,
+      "color_a": [
+       204,
+       29,
+       90
+      ],
+      "color_b": [
+       49,
+       223,
+       224
+      ],
+      "duty": 0.5929600491975682,
+      "period_px": 30
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [
+      "flip_h"
+     ],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 26.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 20035,
+    "spec_version": "0.3"
+   }
+  },
+  "square_d4_flip_v": {
+   "frames_sha256": "69c397c62700c210692fe3c65102eb21cd5e066194bee438886923865340e022",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 89.58500612841668,
+      "color_a": [
+       77,
+       89,
+       141
+      ],
+      "color_b": [
+       211,
+       73,
+       159
+      ],
+      "duty": 0.5140514243272327,
+      "period_px": 31
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [
+      "flip_v"
+     ],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 26.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 20036,
+    "spec_version": "0.3"
+   }
+  },
+  "square_d4_rot180": {
+   "frames_sha256": "87dcb395569d65f4b07351a96866007b6ec556edc1b6e3fed1d7da9856067982",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 82.6023582926396,
+      "color_a": [
+       92,
+       168,
+       13
+      ],
+      "color_b": [
+       216,
+       230,
+       95
+      ],
+      "duty": 0.6086730404735646,
+      "period_px": 51
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [
+      "rot180"
+     ],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 26.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 20038,
+    "spec_version": "0.3"
+   }
+  },
+  "square_d4_rot270": {
+   "frames_sha256": "55893e34ea92d04a48deb4caa34054440d9918758da55f1364a3a40a9cd5067d",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 53.092970852539196,
+      "color_a": [
+       167,
+       25,
+       200
+      ],
+      "color_b": [
+       63,
+       188,
+       134
+      ],
+      "duty": 0.3850770435688688,
+      "period_px": 24
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [
+      "rot270"
+     ],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 26.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 20039,
+    "spec_version": "0.3"
+   }
+  },
+  "square_d4_rot90": {
+   "frames_sha256": "c571adba9c8b4608f39f859f5a8b77b5aa14d4619109eb3ba6c64cc7540bed15",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 41.84046392027586,
+      "color_a": [
+       253,
+       111,
+       2
+      ],
+      "color_b": [
+       179,
+       62,
+       39
+      ],
+      "duty": 0.3864038014138997,
+      "period_px": 78
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [
+      "rot90"
+     ],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 26.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 20037,
+    "spec_version": "0.3"
+   }
+  },
+  "square_down_plain": {
+   "frames_sha256": "585199a30daa7efed3718ba5e8563468b4522cf90b0f48f9ea7e8874a95a06d7",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       300.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10016,
+    "spec_version": "0.3"
+   }
+  },
+  "square_down_texture_stripes": {
+   "frames_sha256": "560a2ee7d29f613d7beb2c43788b5204cc040f2a30d80a3fc09f2bc7ecd343c6",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 150.63582895658317,
+      "color_a": [
+       52,
+       5,
+       76
+      ],
+      "color_b": [
+       201,
+       195,
+       144
+      ],
+      "duty": 0.6173217911900413,
+      "period_px": 54
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       300.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10017,
+    "spec_version": "0.3"
+   }
+  },
+  "square_left_plain": {
+   "frames_sha256": "0a7a650be6a6945772c3c14cfae4027e9a377eff8deafb19f7ce7d0af99514e6",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         -58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       596.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10012,
+    "spec_version": "0.3"
+   }
+  },
+  "square_left_texture_stripes": {
+   "frames_sha256": "6ac52de2c1ab0c95d9c9de538560d4882c5d055056447ad0014ea34d71358d81",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 38.975939673593196,
+      "color_a": [
+       118,
+       85,
+       14
+      ],
+      "color_b": [
+       117,
+       68,
+       101
+      ],
+      "duty": 0.4741668814559518,
+      "period_px": 59
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         -58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       596.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10013,
+    "spec_version": "0.3"
+   }
+  },
+  "square_right_plain": {
+   "frames_sha256": "4e21cde1b088382805def4fa2a3f69e97e9d6ee800231209252a639e04eae8b8",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10010,
+    "spec_version": "0.3"
+   }
+  },
+  "square_right_texture_gradient": {
+   "frames_sha256": "c8dee53ecf4721a8d48ece410bab39172a57864cbf8ce20c7cf51801d371d9ed",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "gradient",
+     "texture_params": {
+      "angle_deg": 211.82356553786377,
+      "color_a": [
+       53,
+       89,
+       200
+      ],
+      "color_b": [
+       205,
+       111,
+       234
+      ],
+      "gamma": 0.7545332897911751
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10011,
+    "spec_version": "0.3"
+   }
+  },
+  "square_size14": {
+   "frames_sha256": "76a4b507b04518c519eb5a7aefc93cd45478367ce97a16773dc7626712fdc1a2",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 14.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       300.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 30047,
+    "spec_version": "0.3"
+   }
+  },
+  "square_size28": {
+   "frames_sha256": "07d5c19d66b2e85b40caea31491e1616b24f985d30c1810d9c5fad21df9e5bc1",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 28.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       300.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 30048,
+    "spec_version": "0.3"
+   }
+  },
+  "square_static_plain": {
+   "frames_sha256": "aedf7b07e5409bc80f67dacf88439004b3c03f4f1ba29bfe1c3ccc5d0d4f53be",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": true
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10018,
+    "spec_version": "0.3"
+   }
+  },
+  "square_static_texture_gradient": {
+   "frames_sha256": "5e3fe909aadfaf5b945e65c9420078cd45bc88ef4d3059857c3a569f9e3f4b85",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "gradient",
+     "texture_params": {
+      "angle_deg": 182.51670111144858,
+      "color_a": [
+       20,
+       174,
+       135
+      ],
+      "color_b": [
+       72,
+       149,
+       22
+      ],
+      "gamma": 1.1206761852299845
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": true
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10019,
+    "spec_version": "0.3"
+   }
+  },
+  "square_up_plain": {
+   "frames_sha256": "666ec23ab3ba2458ba35c375236af02c994146d6c889b4390c8b2f08bd7afb6f",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         -58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       596.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10014,
+    "spec_version": "0.3"
+   }
+  },
+  "square_up_texture_gradient": {
+   "frames_sha256": "9c4cad5ea57dfdc979abf815296f24edbcfd26a24428fa5c29b75e581f7e70d0",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "gradient",
+     "texture_params": {
+      "angle_deg": 351.8795264798062,
+      "color_a": [
+       138,
+       103,
+       128
+      ],
+      "color_b": [
+       124,
+       248,
+       47
+      ],
+      "gamma": 0.8886050650037626
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        60,
+        200,
+        255
+       ],
+       "shape": "square",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         -58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       596.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10015,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_d4_flip_h": {
+   "frames_sha256": "c8e7757b4598a210ede56bede028607a886151955a40ad2ce6fd82158454bdab",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 80.08148232914911,
+      "color_a": [
+       171,
+       54,
+       252
+      ],
+      "color_b": [
+       254,
+       215,
+       150
+      ],
+      "duty": 0.649857148118303,
+      "period_px": 57
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [
+      "flip_h"
+     ],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 26.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 20040,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_d4_flip_v": {
+   "frames_sha256": "03f11f5cb8ab6620c558d2082b44ea425cf4b427e2cc6ae988bc9c28e35b7fa5",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 121.51757064268588,
+      "color_a": [
+       32,
+       245,
+       52
+      ],
+      "color_b": [
+       180,
+       242,
+       36
+      ],
+      "duty": 0.633980855136325,
+      "period_px": 62
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [
+      "flip_v"
+     ],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 26.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 20041,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_d4_rot180": {
+   "frames_sha256": "643c2b169421070174487dcd18d0b74cdb6892d91bb06caaba5cb70290a43514",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 12.024011588074874,
+      "color_a": [
+       203,
+       110,
+       235
+      ],
+      "color_b": [
+       110,
+       123,
+       248
+      ],
+      "duty": 0.5170800242289866,
+      "period_px": 61
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [
+      "rot180"
+     ],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 26.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 20043,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_d4_rot270": {
+   "frames_sha256": "ef3f7fddc966ed8d9349306117771f5cf33df4aaf059d73abafa87792829ca88",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 81.60785860751997,
+      "color_a": [
+       252,
+       140,
+       245
+      ],
+      "color_b": [
+       145,
+       94,
+       148
+      ],
+      "duty": 0.6434259816097712,
+      "period_px": 31
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [
+      "rot270"
+     ],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 26.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 20044,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_d4_rot90": {
+   "frames_sha256": "ca7e65f84d55c6f888d4e90014dd635335c3ba47a745cfc72a5bbbfd8f7fd578",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 143.77819776680062,
+      "color_a": [
+       193,
+       107,
+       154
+      ],
+      "color_b": [
+       176,
+       85,
+       169
+      ],
+      "duty": 0.6055936625728428,
+      "period_px": 47
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [
+      "rot90"
+     ],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 26.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 20042,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_down_plain": {
+   "frames_sha256": "26ba59cd33ce09f2981493a4fe51f07e9c0ef705f463f43f3bf13397685b8c5f",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       300.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10026,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_down_texture_gradient": {
+   "frames_sha256": "6340c5c6fb8ef3bd9ee43c229cff3531c3e81b2dd9c9872a74054ee1668ac264",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "gradient",
+     "texture_params": {
+      "angle_deg": 133.17609877847843,
+      "color_a": [
+       76,
+       194,
+       180
+      ],
+      "color_b": [
+       202,
+       129,
+       123
+      ],
+      "gamma": 0.9928167660911869
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       300.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10027,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_left_plain": {
+   "frames_sha256": "e180403473040e10b549137b1c470cbd9dfd713f842c0f5c0dee954a571bb8ba",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         -58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       596.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10022,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_left_texture_gradient": {
+   "frames_sha256": "91522d0ef4ed91f806a259723a4c49300f3fcbb7c7eaafa9ca638e141e29330a",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "gradient",
+     "texture_params": {
+      "angle_deg": 150.65071969144097,
+      "color_a": [
+       78,
+       123,
+       153
+      ],
+      "color_b": [
+       232,
+       127,
+       204
+      ],
+      "gamma": 1.2709942470645395
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         -58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       596.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10023,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_right_plain": {
+   "frames_sha256": "f9b949121c6d3553478baac2de93cefec24b77a71ad844a8c5fcf1fbe7e9af1f",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10020,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_right_texture_stripes": {
+   "frames_sha256": "f842218cb54176fbfbfbee8012bc0497495c63dad701e5de0f924e5dcf78eab6",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 72.98104912302956,
+      "color_a": [
+       90,
+       222,
+       69
+      ],
+      "color_b": [
+       208,
+       56,
+       158
+      ],
+      "duty": 0.4851349483798627,
+      "period_px": 94
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         58.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       300.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10021,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_size14": {
+   "frames_sha256": "d9e0cd0e883262aedd865f18000950e0662ea2a32cd071c5813c6783fce6076a",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 14.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       300.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 30049,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_size28": {
+   "frames_sha256": "9563e4f2babee9f449cc94d63452f62ed67d378c38b8e6881f050bb0f9ab36b3",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 28.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       300.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 30050,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_static_plain": {
+   "frames_sha256": "fd6c198f50fc02225937317e852c4998b19c4772aeef30f852a71c58d217ac54",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": true
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10028,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_static_texture_stripes": {
+   "frames_sha256": "1301c8ebca300603c1b28b841d695beb85dd98b89f6de46ea4439ece4d5ff43b",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 116.8451321376299,
+      "color_a": [
+       73,
+       216,
+       231
+      ],
+      "color_b": [
+       170,
+       0,
+       103
+      ],
+      "duty": 0.5603905931640478,
+      "period_px": 56
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": true
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         0.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       448.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10029,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_up_plain": {
+   "frames_sha256": "f2e00e12d24a64e8f119939464da83e28bbdc537ce01f38302c8492aa7d05ced",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": null,
+     "texture_params": null,
+     "type": "plain"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         -58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       596.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10024,
+    "spec_version": "0.3"
+   }
+  },
+  "triangle_up_texture_stripes": {
+   "frames_sha256": "a2ea0d931c3d5e31073db53881311d5498af61b6739e49efee9e55532d86c70e",
+   "frames_shape": [
+    40,
+    448,
+    448,
+    3
+   ],
+   "spec": {
+    "background": {
+     "asset_id": null,
+     "gray": 120,
+     "texture_kind": "stripes",
+     "texture_params": {
+      "angle_deg": 72.40097362225387,
+      "color_a": [
+       11,
+       109,
+       76
+      ],
+      "color_b": [
+       79,
+       126,
+       244
+      ],
+      "duty": 0.3831608252839112,
+      "period_px": 57
+     },
+     "type": "texture"
+    },
+    "camera": {
+     "segments": [
+      {
+       "t0": 0.0,
+       "t1": 4.0,
+       "velocity_xy": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "start_center_xy": [
+      448.0,
+      448.0
+     ]
+    },
+    "env_tag": "E1",
+    "level_tag": "L0",
+    "maze": null,
+    "meta": {
+     "canonicalize": [],
+     "condition": "uniform",
+     "is_static": false
+    },
+    "objects": [
+     {
+      "angular_velocity": 0.0,
+      "appearance": {
+       "asset_id": null,
+       "color": [
+        255,
+        80,
+        120
+       ],
+       "shape": "triangle",
+       "size_px": 22.0,
+       "type": "primitive"
+      },
+      "id": "obj1",
+      "radius_rate": 0.0,
+      "segments": [
+       {
+        "t0": 0.0,
+        "t1": 4.0,
+        "velocity_xy": [
+         0.0,
+         -58.0
+        ]
+       }
+      ],
+      "start_xy": [
+       448.0,
+       596.0
+      ]
+     }
+    ],
+    "occluders": [],
+    "primitive_tag": "translation",
+    "render": {
+     "duration_s": 4.0,
+     "fps": 10,
+     "frames_sampled": 8,
+     "out_h": 448,
+     "out_w": 448,
+     "world_h": 896,
+     "world_w": 896
+    },
+    "seed": 10025,
+    "spec_version": "0.3"
+   }
+  }
+ },
+ "git_commit": "99fb74e9986b288788a3968d595a042d71852783",
+ "git_dirty": true,
+ "n_cases": 51,
+ "numpy_version": "1.26.4",
+ "purpose": "golden pixel hashes of the legacy shapes, captured immediately before the diamond/pentagon renderer change"
+}

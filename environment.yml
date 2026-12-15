@@ -1,0 +1,19 @@
+# Recreate with:  conda env create -f environment.yml
+#
+# The generator depends only on numpy / Pillow / imageio(+imageio-ffmpeg), per the
+# absolute constraint in doc/generator/03_mission_direction_poc.md. No torch, no game engine.
+#
+# The self-play trainer (azr/) has its own conda env, `videoazr`; see azr/env/ and
+# azr/scripts/ops/setup_conda_envs.sh. This file is the generator-only env, kept separate so
+# that a clone that only generates data never pulls a 2 GB CUDA wheel:
+#
+#   conda env create -f environment.yml
+#   conda activate videomaze
+name: videomaze
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.13
+  - pip
+  - pip:
+      - -r requirements.txt

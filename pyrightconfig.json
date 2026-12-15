@@ -1,0 +1,14 @@
+{
+  "//": "에디터의 pyright-lsp용. 학습 환경(videoazr)의 패키지로 import 를 해석하고, env.sh 가 PYTHONPATH 에 넣는 세 경로를 그대로 준다. 체크포인트·데이터·로그처럼 파이썬이 아닌 큰 디렉토리는 스캔에서 뺀다.",
+  "venvPath": "/data/lwi2765/anaconda3/envs",
+  "venv": "videoazr",
+  "pythonVersion": "3.12",
+  "extraPaths": ["azr", "azr/verl", "."],
+  "typeCheckingMode": "basic",
+  "exclude": [
+    "azr/checkpoints", "azr/data", "azr/eval/vlm_harness/outputs", "azr/eval/vlm_harness/.runs",
+    "logs", "**/__pycache__", "**/node_modules",
+    "azr/verl/tests", "azr/verl/examples", "azr/verl/recipe"
+  ],
+  "reportMissingModuleSource": "none"
+}

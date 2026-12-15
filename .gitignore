@@ -1,0 +1,61 @@
+# Raw / imported asset sources (large, reconstructible from /data/dataset).
+# Anchored to the repo root on purpose: the unanchored form ignored every
+# data/ directory at any depth, which silently dropped azr/data/motionworld/
+# (needed configs) and verl's trainer/config/data/ from the video-azr branch's
+# commits -- git add skipped them without a word and the branch shipped broken.
+/data/
+
+# Generated clips, frames, specs, qa, manifests
+out/
+clips/
+frames/
+
+# Vendored third-party clone (not our code)
+Absolute-Zero-Reasoner/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Env
+.venv/
+venv/
+
+# 런타임 산출물 (R0 세대의 runs/ 도 여기; probe/ 는 2026-09-20 R0 삭제와 함께 뺐다)
+runs/
+logs/
+
+# Auto-generated source dump (regenerate with tools/bundle_source.sh)
+doc/SOURCE_BUNDLE.md
+doc/figures/shortcut.npz
+doc/figures/probe_baseline.npz
+
+# shapebias datasets: specs/meta/manifest are regenerable from the config
+# (deterministic in master_seed) and videos are tens of GB.
+azr/data/shapebias/
+
+# macOS Finder 메타데이터
+.DS_Store
+
+# direction9 shapebias 데이터 포인터(심링크만 있는 디렉토리). 데이터는 /data/dataset 에 있고
+# 노드마다 실체가 다르다 (2026-09-20 정리).
+azr/data/direction9_shapebias/
+
+# Personal Codex working notes
+/CODEX_NOTES.md
+
+# wandb CLI/API debug logs written to the cwd (wandb.Api(), wandb sync); the run records live under logs/wandb
+wandb/
+# per-campaign smoke job logs (the numbers that matter are quoted in the docs)
+smoke_logs/
+
+# pull_run_artifacts.sh 가 서버에서 가져온 런 산출물 (로컬 전용)
+server_artifacts/
+
+# Local analysis exports, downloaded runs, and transfer archives
+/analysis_exports/
+/run_artifacts/
+/videomaze-runs-*.tar.gz

@@ -1,0 +1,115 @@
+{
+  "_comment": "Strict normalisation dictionary for grading open-ended answers. A response that matches nothing here is parse_fail, NOT wrong -- an unparsed answer says the format instruction failed, which is a different failure from the model getting the motion wrong, and conflating them would let prompt-format problems masquerade as reasoning errors.",
+
+  "_update_policy": "UPDATE BETWEEN RUNS ONLY. Editing this file mid-run silently changes what counts as a correct answer, so metrics before and after the edit would not be comparable and a training signal would shift under the model. Treat it like a frozen eval asset: change it, then start a new run.",
+
+  "_matching_notes": "qa.grade matches on word boundaries, longest phrase first. If surface forms belonging to two DIFFERENT canonical labels both appear ('not moving right'), the result is parse_fail rather than a guess. Keep entries lowercase; the grader lowercases and strips punctuation before matching.",
+
+  "labels": {
+    "right": [
+      "moves to the right", "moving to the right", "move to the right",
+      "moves rightward", "moving rightward", "travels to the right",
+      "to the right", "toward the right", "towards the right",
+      "moves right", "moving right", "goes right", "travels right",
+      "shifts right", "heads right", "rightwards", "rightward", "right"
+    ],
+    "left": [
+      "moves to the left", "moving to the left", "move to the left",
+      "moves leftward", "moving leftward", "travels to the left",
+      "to the left", "toward the left", "towards the left",
+      "moves left", "moving left", "goes left", "travels left",
+      "shifts left", "heads left", "leftwards", "leftward", "left"
+    ],
+    "up": [
+      "moves toward the top", "moves towards the top", "toward the top",
+      "towards the top", "moves upward", "moving upward", "moves upwards",
+      "moves up", "moving up", "goes up", "travels up", "shifts up",
+      "heads up", "rises", "upwards", "upward", "up"
+    ],
+    "down": [
+      "moves toward the bottom", "moves towards the bottom", "toward the bottom",
+      "towards the bottom", "moves downward", "moving downward", "moves downwards",
+      "moves down", "moving down", "goes down", "travels down", "shifts down",
+      "heads down", "falls", "descends", "downwards", "downward", "down"
+    ],
+    "does_not_move": [
+      "does not move", "doesn't move", "does not appear to move",
+      "remains stationary", "remains still", "remains in place",
+      "stays in place", "stays still", "stays put",
+      "no movement", "no motion", "not moving", "without moving",
+      "stationary", "motionless", "immobile", "unmoving", "static", "still"
+    ]
+  },
+
+  "_direction9_note": "Surface forms for the four diagonal classes. Loaded ONLY when a question was built with direction_vocab='direction9' (qa.load_synonyms(direction_vocab=...)); the legacy five-label grader never sees them, so legacy open-ended grading is unchanged by this block.",
+  "direction9_extra_labels": {
+    "up_right": [
+      "moves up and to the right",
+      "moving up and to the right",
+      "up and to the right",
+      "up and right",
+      "upward and to the right",
+      "upwards and to the right",
+      "diagonally up and to the right",
+      "up right",
+      "upward right",
+      "upper right",
+      "top right",
+      "toward the top right",
+      "towards the top right",
+      "northeast",
+      "north east"
+    ],
+    "up_left": [
+      "moves up and to the left",
+      "moving up and to the left",
+      "up and to the left",
+      "up and left",
+      "upward and to the left",
+      "upwards and to the left",
+      "diagonally up and to the left",
+      "up left",
+      "upward left",
+      "upper left",
+      "top left",
+      "toward the top left",
+      "towards the top left",
+      "northwest",
+      "north west"
+    ],
+    "down_left": [
+      "moves down and to the left",
+      "moving down and to the left",
+      "down and to the left",
+      "down and left",
+      "downward and to the left",
+      "downwards and to the left",
+      "diagonally down and to the left",
+      "down left",
+      "downward left",
+      "lower left",
+      "bottom left",
+      "toward the bottom left",
+      "towards the bottom left",
+      "southwest",
+      "south west"
+    ],
+    "down_right": [
+      "moves down and to the right",
+      "moving down and to the right",
+      "down and to the right",
+      "down and right",
+      "downward and to the right",
+      "downwards and to the right",
+      "diagonally down and to the right",
+      "down right",
+      "downward right",
+      "lower right",
+      "bottom right",
+      "toward the bottom right",
+      "towards the bottom right",
+      "southeast",
+      "south east"
+    ]
+  }
+}

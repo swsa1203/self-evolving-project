@@ -1,0 +1,194 @@
+{
+    // launch.json 의 "ARM n 파이프라인 디버그" 구성이 preLaunchTask 로 부르는 태스크들.
+    //
+    // 왜 태스크가 필요한가: 학습 루프는 드라이버 프로세스가 아니라 Ray actor 안에서 돈다.
+    // 그래서 디버거는 "실행"이 아니라 "접속"이어야 하는데, 접속하려면 먼저 학습이 떠서
+    // 리스너를 열어야 한다. 예전에는 이걸 사람이 두 번 눌러서 했다(먼저 launch, 로그에
+    // listening 이 뜨면 attach). 여기 isBackground 태스크가 그 기다림을 대신한다:
+    // endsPattern 이 "[debugpy] ... listening on 127.0.0.1:5678" 줄을 보면 VSCode 가
+    // 그때 디버거를 붙인다. 사용자는 F5 한 번만 누른다.
+    "version": "2.0.0",
+    "inputs": [
+        {
+            // 공용 노드라 남의 잡과 GPU 가 겹치면 둘 다 죽는다. nvidia-smi 로 빈 번호를
+            // 확인하고 넣는다. 여러 장이면 "4,5" 처럼 쉼표로.
+            "id": "cudaDevice",
+            "type": "promptString",
+            "description": "쓸 GPU 번호 (nvidia-smi 로 빈 것을 확인하고 입력)",
+            "default": "0"
+        }
+    ],
+    "tasks": [
+        {
+            "label": "videoazr: ARM 0 디버그 런",
+            "type": "shell",
+            "command": "bash azr/scripts/debug/arm_debug.sh 0",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "CUDA_VISIBLE_DEVICES": "${input:cudaDevice}",
+                    "FAST": "1",
+                    "GPUS": "1",
+                    "STEPS": "2"
+                }
+            },
+            "isBackground": true,
+            "problemMatcher": {
+                "owner": "videoazr",
+                "fileLocation": "absolute",
+                // 진단을 뽑을 생각이 없으므로 아무것도 매칭하지 않는 패턴을 둔다.
+                // (VSCode 는 background 매처에도 pattern 필드를 요구한다)
+                "pattern": [
+                    {
+                        "regexp": "^\\b\\B$",
+                        "file": 1,
+                        "location": 2,
+                        "message": 3
+                    }
+                ],
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": "^\\[arm_debug\\]",
+                    "endsPattern": "\\[debugpy\\].*listening on 127\\.0\\.0\\.1:5678"
+                }
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            "label": "videoazr: ARM 1 디버그 런",
+            "type": "shell",
+            "command": "bash azr/scripts/debug/arm_debug.sh 1",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "CUDA_VISIBLE_DEVICES": "${input:cudaDevice}",
+                    "FAST": "1",
+                    "GPUS": "1",
+                    "STEPS": "2"
+                }
+            },
+            "isBackground": true,
+            "problemMatcher": {
+                "owner": "videoazr",
+                "fileLocation": "absolute",
+                "pattern": [
+                    {
+                        "regexp": "^\\b\\B$",
+                        "file": 1,
+                        "location": 2,
+                        "message": 3
+                    }
+                ],
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": "^\\[arm_debug\\]",
+                    "endsPattern": "\\[debugpy\\].*listening on 127\\.0\\.0\\.1:5678"
+                }
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            "label": "videoazr: ARM 2 디버그 런",
+            "type": "shell",
+            "command": "bash azr/scripts/debug/arm_debug.sh 2",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "CUDA_VISIBLE_DEVICES": "${input:cudaDevice}",
+                    "FAST": "1",
+                    "GPUS": "1",
+                    "STEPS": "2"
+                }
+            },
+            "isBackground": true,
+            "problemMatcher": {
+                "owner": "videoazr",
+                "fileLocation": "absolute",
+                "pattern": [
+                    {
+                        "regexp": "^\\b\\B$",
+                        "file": 1,
+                        "location": 2,
+                        "message": 3
+                    }
+                ],
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": "^\\[arm_debug\\]",
+                    "endsPattern": "\\[debugpy\\].*listening on 127\\.0\\.0\\.1:5678"
+                }
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            // 모델 로딩(가중치 로드 -> LoRA 부착 -> FSDP 샤딩) 안쪽까지 볼 때만.
+            // 이 태스크는 워커도 멈추므로 5678 에 붙은 뒤 5679 에 한 번 더 붙어야 한다.
+            "label": "videoazr: ARM 2 디버그 런 (FSDP 워커까지 정지)",
+            "type": "shell",
+            "command": "bash azr/scripts/debug/arm_debug.sh 2",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "CUDA_VISIBLE_DEVICES": "${input:cudaDevice}",
+                    "FAST": "1",
+                    "GPUS": "1",
+                    "STEPS": "1",
+                    "WORKER": "1"
+                }
+            },
+            "isBackground": true,
+            "problemMatcher": {
+                "owner": "videoazr",
+                "fileLocation": "absolute",
+                "pattern": [
+                    {
+                        "regexp": "^\\b\\B$",
+                        "file": 1,
+                        "location": 2,
+                        "message": 3
+                    }
+                ],
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": "^\\[arm_debug\\]",
+                    "endsPattern": "\\[debugpy\\].*listening on 127\\.0\\.0\\.1:5678"
+                }
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            // 디버깅을 끊었는데 터미널의 학습 프로세스가 안 죽었을 때 쓴다.
+            // 죽이는 것은 -debug 실험 이름을 달고 있는 드라이버뿐이다. Ray 클러스터는
+            // 그 드라이버가 ray.init() 으로 띄운 것이라 드라이버가 죽으면 같이 내려간다.
+            // `ray stop` 은 절대 넣지 않는다 -- 같은 노드에서 도는 진짜 학습 잡의 Ray 까지
+            // 통째로 죽인다.
+            "label": "videoazr: 남은 디버그 프로세스 정리",
+            "type": "shell",
+            "command": "pkill -f 'video_azr.main_video_azr.*experiment_name=arm.*-debug' && echo '디버그 드라이버를 정리했다' || echo '남은 디버그 프로세스가 없다'",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        }
+    ]
+}

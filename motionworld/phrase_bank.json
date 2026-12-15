@@ -1,0 +1,45 @@
+{
+  "_comment": "Question paraphrases, 16 per type. Generated once and committed; qa.py selects by seed and never generates text at runtime. Regenerate only between runs, never mid-run, or the same spec would produce different prompts.",
+
+  "_review_direction_mcq": "Self-review of the 16 MCQ phrasings. (a) Direction-neutral: none names or hints at an axis or a side; none uses words like 'across', 'along', 'toward the edge' that could bias a guess. (b) Motion-neutral: this matters more than it looks, because one fifth of clips are static and 'it does not move' is an option. Phrasings such as 'In which direction does the object move?' would presuppose movement and quietly rule that option out, so every entry either asks about 'motion' as a neutral noun, hedges with 'if any', or asks which option 'describes'/'matches' the object rather than where it went. (c) Natural as a multiple-choice stem: each ends in a question that an option list answers, and each refers to 'the option'/'the following' so the choice list is grammatically expected.",
+
+  "direction_mcq": [
+    "Which option best describes the object's motion in this video?",
+    "Watch the object across the frames. Which option matches what it does?",
+    "Select the option that best describes how the object behaves over the clip.",
+    "Based on these frames, which option describes the object's movement?",
+    "Choose the option that matches the object's motion, if any.",
+    "Which of the following best characterises what the object does in this clip?",
+    "Consider the object's position over time. Which option fits?",
+    "From the frames shown, which option describes the object's motion?",
+    "Which statement about the object's movement is correct?",
+    "Pick the option that describes what happens to the object's position.",
+    "Across this sequence, which option matches the object's behaviour?",
+    "Which option correctly describes how the object's position changes?",
+    "Examine the frames in order. Which option applies to the object?",
+    "Which of these best matches the motion of the object in the video?",
+    "Judging by the frames, which option describes the object?",
+    "Which option is true of the object's movement in this clip?"
+  ],
+
+  "_review_direction_open": "Self-review of the 16 open-ended phrasings. (a) Direction-neutral: no entry names an axis, a side, or a reference point that would seed a guess. (b) Motion-neutral: same static-clip concern as above; entries either treat 'motion' as a neutral noun to be reported, or add 'if at all'/'if any', so answering 'it does not move' is a natural response rather than a refusal to answer the question asked. (c) Natural without options: each is an imperative or a wh-question that a short free-text phrase answers, and none refers to options, letters or choosing, which would dangle with no list present. Kept short so the format instruction in prompts.py (one line) is not fighting the stem.",
+
+  "direction_open": [
+    "Describe the object's motion in this video.",
+    "How does the object move across these frames, if at all?",
+    "State how the object's position changes over the clip.",
+    "Watch the object and report its motion.",
+    "In one short phrase, describe what the object does.",
+    "Report how the object behaves over this sequence.",
+    "What happens to the object's position in this video?",
+    "Summarise the object's movement.",
+    "Looking at the frames in order, describe the object's motion.",
+    "How would you describe the way the object moves, if it moves?",
+    "Give the object's motion in this clip.",
+    "Describe what the object does over these frames.",
+    "State the object's movement, if any.",
+    "Report what happens to the object across the sequence.",
+    "Describe how the object's location changes in this video.",
+    "What is the object's motion in this clip?"
+  ]
+}
